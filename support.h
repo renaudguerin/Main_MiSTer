@@ -116,5 +116,8 @@
 // VideoBrain support
 #include "support/videobrain/videobrain.h"
 
+// Amstrad CPC support
+#include "support/amstrad/amstrad.h"
+
 // cores without consolidated support code
 #include "support/core/core_ids.h"

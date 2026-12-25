@@ -3,13 +3,6 @@
 #include "../../user_io.h"
 #include "core_ids.h"
 
-char is_cpc()
-{
-	static int is_cpc_type = 0;
-	if (!is_cpc_type && user_io_get_core_name(1)[0]) is_cpc_type = strcasecmp(user_io_get_core_name(1), "amstrad") ? 2 : 1;
-	return (is_cpc_type == 1);
-}
-
 char is_zx81()
 {
 	static int is_zx81_type = 0;
