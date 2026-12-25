@@ -96,6 +96,8 @@ uint32_t user_io_get_activity_seq()
 
 void user_io_store_filename(const char *filename)
 {
+	if (is_cpc()) amstrad_set_media(filename);
+
 	const char *p = strrchr(filename, '/');
 	if (p) strcpy(last_filename, p + 1);
 	else strcpy(last_filename, filename);
@@ -2652,6 +2654,7 @@ static void show_core_info(int info_n)
 		{
 			static char str[256];
 			substrcpy(str, p, info_n);
+			if (is_cpc() && amstrad_core_info(str)) break;
 			if (strlen(str)) Info(str);
 			break;
 		}

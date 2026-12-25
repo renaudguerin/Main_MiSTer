@@ -118,3 +118,6 @@
 
 // cores without consolidated support code
 #include "support/core/core_ids.h"
+
+// Amstrad CPC support
+#include "support/amstrad/amstrad.h"
