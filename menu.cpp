@@ -2901,6 +2901,7 @@ void HandleUI(void)
 
 									user_io_status_set(opt, 1, ex);
 									if (is_n64() && !ex && !strcmp(opt, "[41]")) n64_save_dd_disk();
+									if (is_cpc() && !ex && bit == AMSTRAD_BIT_NEW_DISK) amstrad_new_disk();
 									user_io_status_set(opt, 0, ex);
 
 									menustate = MENU_GENERIC_MAIN1;
