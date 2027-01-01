@@ -24,11 +24,11 @@
 // DDR3 layout, in little-endian 32-bit words:
 //   0,1  generation, then 0. All ones while the core is writing.
 //   2,3  file size in words, then 0
-//   4..  the .sna file: header, up to 128K of RAM, CPC+ chunk of the Plus models
+//   4..  the .sna file: header, up to 576K of RAM, CPC+ chunk of the Plus models
 #define SLOT_ADDR 0x3E000000
 #define SLOT_HDR  4
 #define SNA_HDR   (0x100 / 4)
-#define SNA_MAX   ((0x100 + 0x20000 + 0x900) / 4)
+#define SNA_MAX   ((0x100 + 0x90000 + 0x900) / 4)
 
 static uint32_t slot[SLOT_HDR + SNA_MAX];
 static char notice[400]; // shown once the menu is closed
